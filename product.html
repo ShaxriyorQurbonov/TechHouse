@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahsulot - Tech House</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.0/font/bootstrap-icons.css">
+    <link rel="styleshstyle.css">
+</head>
+
+<body>
+
+    <div class="main-container bg-white shadow-sm mx-auto">
+
+        <!-- Top Bar -->
+        <div class="top-bar text-white py-1 px-3">
+            <div class="d-flex justify-content-between align-items-center">
+                <div class="small-text">
+                    <i class="bi bi-geo-alt-fill me-1"></i> Toshkent sh., Chilonzor 
+                    <span class="ms-3 d-none d-md-inline"><i class="bi bi-telephone-fill me-1"></i> +998 71 200 00 00</span>
+                </div>
+                <div class="small-text">
+                    <a href="stores.html" class="text-white text-decoration-none me-3">Do'konlarimiz</a>
+                    <a href="contact.html" class="text-white text-decoration-none">Yordam</a>
+                </div>
+            </div>
+        </div>
+        
+        <header class="bg-white border-bottom sticky-top" style="z-index: 1020;">
+            
+            <div class="py-3 px-4">
+                <div class="row align-items-center">
+                    
+                    <div class="col-md-3 col-6">
+                        <a class="navbar-brand logo-text" href="index.html">Tech House</a>
+                    </div>
+
+                    <div class="col-md-6 d-none d-md-block">
+                        <form class="position-relative search-box-wrapper">
+                            <input type="text" id="searchInput" class="form-control search-input" placeholder="Mahsulotlarni qidirish...">
+                            <button type="button" class="btn search-btn"><i class="bi bi-search"></i></button>
+                        </form>
+                    </div>
+
+                    <div class="col-md-3 col-6 text-end">
+                        <div class="d-flex justify-content-end align-items-center gap-3">
+                            
+                            <a href="favorites.html" class="nav-icon position-relative">
+                                <i class="bi bi-heart"></i>
+                                <span class="badge-count bg-danger" id="globalFavCount">0</span>
+                            </a>
+
+                            <a href="cart.html" class="nav-icon position-relative">
+                                <i class="bi bi-cart3"></i>
+                                <span class="badge-count bg-primary" id="globalCartCount">0</span>
+                            </a>
+
+                            <a href="login.html" class="nav-icon" id="userProfileIcon">
+                                <i class="bi bi-person"></i>
+                            </a>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="px-4 border-top">
+                <nav class="navbar navbar-expand-lg p-0">
+                    <button class="navbar-toggler my-2 w-100" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu">
+                        <span class="navbar-toggler-icon"></span> Menu
+                    </button>
+                    
+                    <div class="collapse navbar-collapse" id="mainMenu">
+                        <ul class="navbar-nav py-2 gap-4 main-links">
+                            <li class="nav-item"><a class="nav-link" href="index.html">Bosh sahifa</a></li>
+                            <li class="nav-item"><a class="nav-link" href="about.html">Biz haqimizda</a></li>
+                            <li class="nav-item"><a class="nav-link" href="services.html">Xizmatlar</a></li>
+                            <li class="nav-item"><a class="nav-link" href="products.html">Mahsulotlar</a></li>
+                            <li class="nav-item"><a class="nav-link" href="stores.html">Do'konlar</a></li>
+                            <li class="nav-item"><a class="nav-link" href="membership.html">A'zolik</a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html">Bog'lanish</a></li>
+                        </ul>
+                    </div>
+                </nav>
+            </div>
+        </header>
+
+        <!-- Breadcrumb -->
+        <div class="breadcrumb-section px-4 py-3">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="index.html">Bosh sahifa</a></li>
+                    <li class="breadcrumb-item"><a href="product.html">Mahsulot tavsifi</a></li>
+                    <li class="breadcrumb-item active">Samsung Mikroto'lqinli pech MS23K3513AK</li>
+                </ol>
+            </nav>
+        </div>
+
+        <!-- Product Detail Page -->
+        <section class="product-detail-page py-5 px-4">
+            <div class="container-fluid">
+                <div class="row g-4">
+
+                    <!-- Product Images -->
+                    <div class="col-lg-6">
+                        <div class="product-detail-image mb-3">
+                            <span class="product-badge badge-top">Top</span>
+                            <img src="texnika.png" class="hero-main-img img-fluid">
+                        </div>
+                        <div class="product-thumbnails">
+                            <img src="texnika.png" class="hero-main-img img-fluid">
+                            <img src="texnika.png" class="hero-main-img img-fluid">
+                            <img src="texnika.png" class="hero-main-img img-fluid">
+                        </div>
+                    </div>
+
+                    <!-- Product Info -->
+                    <div class="col-lg-6">
+                        <div class="product-detail-info">
+                            <span class="product-brand-large">Samsung</span>
+                            <h1 class="product-detail-title">Samsung Mikroto'lqinli pech MS23K3513AK</h1>
+
+                            <div class="product-rating mb-3">
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-fill text-warning"></i>
+                                <i class="bi bi-star-half text-warning"></i>
+                                <span class="ms-2 text-muted">(128 ta sharh)</span>
+                            </div>
+
+                            <div class="product-detail-price mb-4">
+                                <span class="current-price">1,299,000 so'm</span>
+                                <span class="old-price">1,599,000 so'm</span>
+                                <span class="discount-badge">-19%</span>
+                            </div>
+
+                            <div class="product-features mb-4">
+                                <h6 class="fw-bold mb-3">Asosiy xususiyatlar:</h6>
+                                <ul class="features-list">
+                                    <li><i class="bi bi-check-circle-fill text-success me-2"></i>Hajmi: 23 litr</li>
+                                    <li><i class="bi bi-check-circle-fill text-success me-2"></i>Quvvat: 800W</li>
+                                    <li><i class="bi bi-check-circle-fill text-success me-2"></i>Rang: Qora</li>
+                                    <li><i class="bi bi-check-circle-fill text-success me-2"></i>Kafolat: 2 yil</li>
+                                    <li><i class="bi bi-check-circle-fill text-success me-2"></i>Bepul yetkazib berish
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="product-actions mb-4">
+                                <div class="quantity-selector mb-3">
+                                    <button class="qty-btn">-</button>
+                                    <input type="number" value="1" min="1" class="qty-input">
+                                    <button class="qty-btn">+</button>
+                                </div>
+
+                                <div class="d-flex gap-2">
+                                    <a href="cart.html" class="btn btn-primary flex-grow-1 py-3">
+                                        <i class="bi bi-cart3 me-2"></i>Savatga qo'shish
+                                    </a>
+                                    <button class="btn btn-outline-danger py-3 px-4">
+                                        <i class="bi bi-heart"></i>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="product-delivery-info">
+                                <div class="delivery-item">
+                                    <i class="bi bi-truck text-primary"></i>
+                                    <div>
+                                        <p class="fw-bold mb-0">Bepul yetkazib berish</p>
+                                        <p class="text-muted small mb-0">Toshkent bo'ylab 24 soat ichida</p>
+                                    </div>
+                                </div>
+                                <div class="delivery-item">
+                                    <i class="bi bi-shield-check text-primary"></i>
+                                    <div>
+                                        <p class="fw-bold mb-0">Rasmiy kafolat</p>
+                                        <p class="text-muted small mb-0">2 yillik ishlab chiqaruvchi kafolati</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Product Description -->
+                <div class="row mt-5">
+                    <div class="col-12">
+                        <ul class="nav nav-tabs mb-4">
+                            <li class="nav-item">
+                                <a class="nav-link active" data-bs-toggle="tab" href="#description">Tavsif</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" data-bs-toggle="tab" href="#specs">Xususiyatlar</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" data-bs-toggle="tab" href="#reviews">Sharhlar (128)</a>
+                            </li>
+                        </ul>
+
+                        <div class="tab-content">
+                            <div class="tab-pane fade show active" id="description">
+                                <p>Samsung MS23K3513AK mikroto'lqinli pech zamonaviy dizayn va yuqori sifatni o'zida
+                                    mujassam etgan. 23 litrlik hajmi va 800W quvvati bilan u har qanday taomni tez va
+                                    bir xilda isitish imkonini beradi.</p>
+                                <p>Qulay boshqaruv paneli va ko'plab avtomatik dasturlar ovqat pishirishni
+                                    osonlashtiradi. Keramik qoplama esa tozalashni juda qulay qiladi.</p>
+                            </div>
+                            <div class="tab-pane fade" id="specs">
+                                <table class="table">
+                                    <tr>
+                                        <td class="fw-bold">Hajmi</td>
+                                        <td>23 litr</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold">Quvvat</td>
+                                        <td>800W</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold">Rang</td>
+                                        <td>Qora</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold">O'lchamlari</td>
+                                        <td>489 x 275 x 392 mm</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold">Og'irligi</td>
+                                        <td>11.5 kg</td>
+                                    </tr>
+                                    <tr>
+                                        <td class="fw-bold">Kafolat</td>
+                                        <td>2 yil</td>
+                                    </tr>
+                                </table>
+                            </div>
+                            <div class="tab-pane fade" id="reviews">
+                                <p>Sharhlar bo'limi tez orada qo'shiladi...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="site-footer px-5">
+            <div class="row g-4">
+                
+                <div class="col-lg-4 col-md-6">
+                    <h5 class="text-white fw-bold mb-3" style="font-size: 24px;">Tech House</h5>
+                    <p class="footer-text">
+                        O'zbekistondagi eng ishonchli maishiy texnika do'koni. Sifat va kafolat bizning ustuvor vazifamizdir.
+                    </p>
+                    <div class="d-flex">
+                        <a href="#" class="social-btn"><i class="bi bi-facebook"></i></a>
+                        <a href="#" class="social-btn"><i class="bi bi-instagram"></i></a>
+                        <a href="#" class="social-btn"><i class="bi bi-telegram"></i></a>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6">
+                    <h6 class="footer-title">Sahifalar</h6>
+                    <ul class="footer-links">
+                        <li><a href="about.html">Biz haqimizda</a></li>
+                        <li><a href="products.html">Mahsulotlar</a></li>
+                        <li><a href="services.html">Xizmatlar</a></li>
+                        <li><a href="stores.html">Do'konlar</a></li>
+                        <li><a href="contact.html">Bog'lanish</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="footer-title">Kategoriyalar</h6>
+                    <ul class="footer-links">
+                        <li class="nav-item"><a class="nav-link " href="products.html">Oshxona jihozlari</a></li>
+                        <li class="nav-item"><a class="nav-link " href="products.html">Tozalash texnikasi</a></li>
+                        <li class="nav-item"><a class="nav-link " href="products.html">Isitish va sovutish</a></li>
+                        <li class="nav-item"><a class="nav-link " href="products.html">Shaxsiy parvarish</a></li>
+                        <li class="nav-item"><a class="nav-link " href="products.html">Aqlli uy</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-3 col-md-6">
+                    <h6 class="footer-title">Bog'lanish</h6>
+                    <ul class="footer-links">
+                        <li class="d-flex text-white-50 mb-3">
+                            <i class="bi bi-telephone me-2 text-primary"></i> +998 71 200 00 00
+                        </li>
+                        <li class="d-flex text-white-50 mb-3">
+                            <i class="bi bi-envelope me-2 text-primary"></i> info@techhouse.uz
+                        </li>
+                        <li class="d-flex text-white-50">
+                            <i class="bi bi-geo-alt me-2 text-primary"></i> Toshkent sh., Chilonzor tumani, Bunyodkor ko'chasi 15-uy
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom d-flex flex-column flex-md-row justify-content-between align-items-center">
+                <p class="mb-2 mb-md-0">© 2026 Tech House. Barcha huquqlar himoyalangan.</p>
+                <div>
+                    <span class="payment-badge">UzCard</span>
+                    <span class="payment-badge">Humo</span>
+                    <span class="payment-badge">Visa</span>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,2391 @@
+/* style.css */
+
+body {
+    background-color: #f8f9fa;
+    /* Orqa fon sal kulrang */
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+}
+
+/* --- ASOSIY CONTAINER (SIZNING O'ZGARTIRISHINGIZ) --- */
+.main-container {
+    width: 1500px;
+    /* Siz so'ragan o'lcham */
+    min-height: 100vh;
+    margin: 0 auto;
+    /* O'rtada turishi uchun */
+    position: relative;
+    background-color: white;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
+    /* Chiroyli ko'rinishi uchun soya */
+}
+
+/* 1. TOP BAR */
+.top-bar {
+    background-color: #1a1e21;
+    font-size: 12px;
+}
+
+/* 2. HEADER */
+.logo-text {
+    font-size: 28px;
+    font-weight: 800;
+    color: #2563EB !important;
+}
+
+/* Search Box */
+.search-box-wrapper {
+    position: relative;
+}
+
+.search-input {
+    border-radius: 50px;
+    padding-left: 20px;
+    padding-right: 50px;
+    border: 1px solid #ced4da;
+    background-color: #f8f9fa;
+}
+
+.search-input:focus {
+    box-shadow: none;
+    border-color: #2563EB;
+    background-color: #fff;
+}
+
+.search-btn {
+    position: absolute;
+    right: 5px;
+    top: 2px;
+    border: none;
+    background: none;
+    color: #555;
+}
+
+/* Iconlar */
+.nav-icon {
+    font-size: 22px;
+    color: #333;
+    text-decoration: none;
+}
+
+.badge-count {
+    position: absolute;
+    top: -5px;
+    right: -8px;
+    border-radius: 50%;
+    font-size: 10px;
+    padding: 3px 6px;
+    color: white;
+}
+
+/* Menu Links */
+.main-links .nav-link {
+    font-size: 15px;
+    color: #555;
+    font-weight: 500;
+}
+
+.main-links .nav-link:hover,
+.main-links .nav-link.active {
+    color: #2563EB;
+}
+
+/* 3. HERO SECTION */
+.hero-wrapper {
+    width: 100%;
+}
+
+.hero-box {
+    background-color: #1d4ed8;
+    border-radius: 15px;
+    overflow: hidden;
+    min-height: 500px;
+    width: 100%;
+}
+
+.badge-custom {
+    background: rgba(255, 255, 255, 0.2);
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.hero-title {
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.text-yellow {
+    color: #FFD700;
+}
+
+.hero-main-img {
+    max-height: 450px;
+    transform: translateY(20px);
+}
+
+/* --- 4. AKSIYADA (PRODUCT CARDS) --- */
+
+/* Sarlavha qatori */
+.section-header h2 {
+    font-weight: 700;
+    font-size: 28px;
+}
+
+
+/* Karta dizayni */
+.product-card {
+    transition: all 0.3s ease;
+    background: #fff;
+    border: 1px solid #eee;
+    /* Juda nozik chegara */
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+}
+
+.product-card:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    /* Hover bo'lganda ko'tariladi */
+    border-color: transparent;
+}
+
+/* --- 6. SLIDER SOZLAMALARI --- */
+
+/* Scroll container - Silliq yurishi uchun */
+.scroll-container {
+    scroll-behavior: smooth;
+    /* JSsiz ham silliq yuradi */
+    -ms-overflow-style: none;
+    /* IE va Edge uchun scrollbarni yashirish */
+    scrollbar-width: none;
+    /* Firefox uchun */
+}
+
+/* Chrome, Safari va Opera uchun scrollbarni yashirish */
+.scroll-container::-webkit-scrollbar {
+    display: none;
+}
+
+/* Karta ichidagi rasm */
+.product-img-box {
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background-color: #f9f9f9;
+    /* Rasm tagida sal kulrang fon */
+}
+
+.product-img-box img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* Badges (Top, Chegirma) */
+.card-badge {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.badge-top {
+    background-color: #FFF3CD;
+    color: #856404;
+}
+
+/* Sariq */
+.badge-sale {
+    background-color: #F8D7DA;
+    color: #721C24;
+}
+
+/* Qizilroq */
+
+/* O'ng tarafdagi iconlar (Yurak, Solishtirish) */
+.card-actions {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.action-btn {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.8);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #555;
+    text-decoration: none;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    transition: 0.2s;
+}
+
+.action-btn:hover {
+    background-color: #2563EB;
+    color: white;
+}
+
+/* Matnlar va Narx */
+.product-brand {
+    font-size: 12px;
+    color: #777;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.product-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 15px;
+    line-height: 1.4;
+    height: 44px;
+    /* Ikki qator bo'lsa ham bir xil balandlikda turishi uchun */
+    overflow: hidden;
+}
+
+.product-price {
+    font-size: 18px;
+    font-weight: 800;
+    color: #000;
+}
+
+/* Savatga tugmasi */
+.btn-cart {
+    background-color: #2563EB;
+    color: white;
+    font-size: 14px;
+    padding: 8px 16px;
+    border-radius: 8px;
+    border: none;
+    font-weight: 500;
+}
+
+.btn-cart:hover {
+    background-color: #1d4ed8;
+    color: white;
+}
+
+/* --- 6. TOP MAHSULOTLAR UCHUN QO'SHIMCHA --- */
+
+/* 1. Yashil Badge (Yangi mahsulotlar uchun) */
+.badge-new {
+    background-color: #d1e7dd;
+    /* Och yashil fon */
+    color: #0f5132;
+    /* To'q yashil yozuv */
+}
+
+/* 2. "Barchasini ko'rish" tugmasi */
+.btn-outline-primary {
+    border-color: #2563EB;
+    color: #2563EB;
+    border-radius: 8px;
+    /* Sal yumaloqroq */
+    font-weight: 500;
+}
+
+.btn-outline-primary:hover {
+    background-color: #2563EB;
+    color: white;
+}
+
+/* 3. Qizil yurakcha (Bosilgan holat uchun) */
+.bi-heart-fill.text-danger {
+    color: #dc3545 !important;
+    /* Aniq qizil rang */
+}
+
+/* --- 7. TRENDDAGI MAHSULOTLAR --- */
+
+.trend-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    border: 1px solid #eee;
+    /* Nozik chegara */
+    transition: all 0.3s ease;
+    height: 100%;
+    /* Balandligi bir xil bo'lishi uchun */
+    display: flex;
+    flex-direction: column;
+    /* Ichidagi elementlarni pastma-past joylash */
+}
+
+.trend-card:hover {
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transform: translateY(-5px);
+}
+
+/* Rasm qismi */
+.trend-img-box {
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.trend-img-box img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* Rating (Sariq yulduzcha) */
+.rating-badge {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: #fff9c4;
+    /* Och sariq fon */
+    color: #fbc02d;
+    /* To'q sariq yozuv */
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+/* Matnlar */
+.trend-brand {
+    font-size: 13px;
+    color: #2563EB;
+    /* Ko'k rang */
+    font-weight: 500;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.trend-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.trend-desc {
+    font-size: 13px;
+    color: #777;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    flex-grow: 1;
+    /* Matn oz bo'lsa ham joyni to'ldirib turadi */
+}
+
+/* Pastki qism (Narx va Tugma) */
+.trend-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto;
+    /* Eng pastga taqaladi */
+}
+
+.trend-price {
+    font-size: 20px;
+    font-weight: 800;
+    color: #000;
+}
+
+.btn-detail {
+    border: 1px solid #2563EB;
+    color: #2563EB;
+    background: transparent;
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-weight: 500;
+    transition: 0.2s;
+    text-decoration: none;
+}
+
+.btn-detail:hover {
+    background: #2563EB;
+    color: white;
+}
+
+/* --- 8. SODIQ MIJOZLAR (LOYALTY) BO'LIMI --- */
+
+/* Orqa fon (Och havorang) */
+.loyalty-section {
+    background-color: #f0f7ff;
+    /* Rasmga mos och fon */
+    border-radius: 20px;
+    /* Bo'limning o'zi ham sal yumaloq */
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+/* Sarlavha tepasidagi kichik badge */
+.badge-soft {
+    background-color: #e0eaff;
+    color: #2563EB;
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 14px;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+/* --- KARTALAR DIZAYNI --- */
+.loyalty-card {
+    background: #fff;
+    border-radius: 24px;
+    /* Kattaroq radius */
+    padding: 40px 20px;
+    text-align: center;
+    position: relative;
+    border: 2px solid transparent;
+    /* Chegara o'rni */
+    transition: all 0.3s ease;
+
+    /* SIZ SO'RAGAN KUCHLI SOYA (BOX SHADOW) */
+    box-shadow: 0 20px 50px rgba(37, 99, 235, 0.1);
+    /* Ko'kroq tusdagi soya */
+}
+
+.loyalty-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 30px 60px rgba(37, 99, 235, 0.2);
+    /* Hoverda soya yanada kuchayadi */
+}
+
+/* O'rtadagi karta (Kumush - Ajralib turishi uchun) */
+.loyalty-card.featured {
+    border-color: #2563EB;
+    /* Ko'k ramka */
+    z-index: 2;
+    /* Boshqalardan oldinda */
+    transform: scale(1.05);
+    /* Sal kattaroq */
+}
+
+/* "Mashhur" belgisi (O'rtadagi kartada) */
+.badge-popular {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #2563EB;
+    color: white;
+    padding: 5px 20px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(37, 99, 235, 0.3);
+}
+
+/* Iconlar */
+.medal-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+
+.bronze {
+    color: #cd7f32;
+}
+
+/* Bronza rangi */
+.silver {
+    color: #a0a0a0;
+}
+
+/* Kumush rangi */
+.gold {
+    color: #ffd700;
+}
+
+/* Oltin rangi */
+
+/* Foizlar */
+.loyalty-percent {
+    font-size: 3rem;
+    font-weight: 800;
+    color: #2563EB;
+    line-height: 1;
+    margin: 10px 0;
+}
+
+/* Pastdagi kichik xususiyat kartalari */
+.feature-box {
+    background: #fff;
+    padding: 20px;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    /* Yengil soya */
+}
+
+.feature-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #e0eaff;
+    color: #2563EB;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+
+/* --- 9. PROMO BANNERLAR --- */
+.promo-box {
+    border-radius: 20px;
+    padding: 40px;
+    height: 100%;
+    /* Ikkala banner bo'yi teng bo'lishi uchun */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Qora banner */
+.banner-black {
+    background-color: #000;
+    color: white;
+}
+
+.text-yellow-accent {
+    color: #FFD700;
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Ko'k banner */
+.banner-blue {
+    background-color: #0f172a;
+    /* To'q ko'k rang */
+    color: white;
+}
+
+.text-blue-accent {
+    color: #60a5fa;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+/* Banner tugmalari */
+.btn-white {
+    background-color: white;
+    color: black;
+    font-weight: 600;
+    padding: 10px 24px;
+    border-radius: 8px;
+    border: none;
+}
+
+.btn-white:hover {
+    background-color: #f0f0f0;
+}
+
+.btn-blue-accent {
+    background-color: #2563EB;
+    color: white;
+    font-weight: 600;
+    padding: 10px 24px;
+    border-radius: 8px;
+    border: none;
+}
+
+.btn-blue-accent:hover {
+    background-color: #1d4ed8;
+    color: white;
+}
+
+/* --- 10. FAQ (SAVOL-JAVOB) --- */
+.faq-section {
+    max-width: 800px;
+    /* Savollar juda keng bo'lib ketmasligi uchun */
+    margin: 0 auto;
+}
+
+.custom-accordion .accordion-item {
+    border: none;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    /* Har bir savol orasida joy */
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
+    /* Yengil soya */
+}
+
+.custom-accordion .accordion-button {
+    background-color: white;
+    color: #333;
+    font-weight: 600;
+    padding: 20px;
+    font-size: 16px;
+    box-shadow: none;
+    /* Bosilganda ko'k chiziq chiqmasligi uchun */
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+    background-color: #fff;
+    color: #2563EB;
+    /* Ochilganda yozuv ko'k bo'ladi */
+}
+
+.custom-accordion .accordion-body {
+    padding: 20px;
+    color: #666;
+    line-height: 1.6;
+    border-top: 1px solid #f0f0f0;
+}
+
+/* --- 11. MIJOZLAR FIKRI --- */
+.review-card {
+    background-color: #f8f9fa;
+    /* Juda och kulrang */
+    border-radius: 16px;
+    padding: 30px;
+    height: 100%;
+    transition: 0.3s;
+}
+
+.review-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.avatar-circle {
+    width: 50px;
+    height: 50px;
+    background-color: #2563EB;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+/* --- 12. FOOTER (PASTKI QISM) --- */
+.site-footer {
+    background-color: #111827;
+    /* To'q qora-ko'k rang */
+    color: #9ca3af;
+    /* Kulrang matn */
+    padding-top: 60px;
+    padding-bottom: 20px;
+    margin-top: 80px;
+
+    /* Footer konteynerni to'liq egallashi uchun */
+    /* border-radius: 0 0 20px 20px; Faqat pastki burchaklarni yumaloqlaymiz */
+}
+
+.footer-title {
+    color: white;
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.footer-text {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Social Icons */
+.social-btn {
+    width: 40px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-right: 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.social-btn:hover {
+    background-color: #2563EB;
+    color: white;
+}
+
+/* Linklar */
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: #9ca3af;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.footer-links a:hover {
+    color: #2563EB;
+    padding-left: 5px;
+    /* Hover bo'lganda ozgina suriladi */
+}
+
+/* Pastki qism (Copyright) */
+.footer-bottom {
+    /* border-top: 1px solid rgba(255,255,255,0.1); */
+    padding-top: 20px;
+    margin-top: 40px;
+    font-size: 13px;
+}
+
+/* To'lov kartalari iconlari */
+.payment-badge {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+/* --- BIZ HAQIMIZDA (ABOUT PAGE) --- */
+
+/* Sahifa sarlavhasi (Biz haqimizda) */
+.about-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #111;
+    margin-bottom: 30px;
+}
+
+/* Asosiy matn */
+.about-text {
+    font-size: 18px;
+    line-height: 1.8;
+    /* Qatorlar orasi ochiqroq bo'lsin */
+    color: #555;
+    /* Matn rangi sal kulrang */
+    margin-bottom: 40px;
+}
+
+/* Katta rasm konteyneri */
+.about-image-wrapper {
+    width: 100%;
+    height: 500px;
+    /* Rasm balandligi */
+    overflow: hidden;
+    /* Rasm qirqib tashlanmasligi uchun */
+    border-radius: 20px;
+    /* Chetlarini yumaloqlash */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    /* Soya berish */
+}
+
+/* Rasmning o'zi */
+.about-main-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    /* Rasm cho'zilib ketmasdan joylashishi uchun */
+    display: block;
+}
+
+/* --- BIZNING MAQSADIMIZ --- */
+.goal-card {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(37, 99, 235, 0.08);
+    /* Yengil ko'k soya */
+    border-left: 5px solid #2563EB;
+    /* Chap tomondan ko'k chiziq */
+    margin-bottom: 60px;
+    /* Pastki qismdan joy tashlash */
+}
+
+/* --- NEGA AYNAN BIZ (XUSUSIYATLAR) --- */
+.feature-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 25px;
+    height: 100%;
+    border: 1px solid #f0f0f0;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    /* Icon va yozuvni to'g'irlash */
+    gap: 15px;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+    /* Tepaga qalqib chiqadi */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+    border-color: #2563EB;
+}
+
+/* Icon uchun dumaloq joy */
+.feature-icon-box {
+    width: 50px;
+    height: 50px;
+    background-color: #eff6ff;
+    /* Och ko'k fon */
+    color: #2563EB;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    flex-shrink: 0;
+    /* Icon ezilib qolmasligi uchun */
+}
+
+.feature-text {
+    font-weight: 600;
+    color: #333;
+    font-size: 16px;
+    margin: 0;
+}
+
+/* --- BIZNING XIZMATLAR (SERVICES PAGE) --- */
+
+.service-card {
+    background-color: #fff;
+    padding: 35px; /* Ichki bo'shliq */
+    border-radius: 16px; /* Chetlarini yumaloqlash */
+    
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04); 
+    
+    transition: all 0.3s ease; /* Hover effekti silliq bo'lishi uchun */
+    display: flex; /* Ikonka va matn yonma-yon turishi uchun */
+    align-items: flex-start; /* Tepadanoq tekislash */
+    gap: 25px; /* Ikonka va matn orasidagi masofa */
+    height: 100%; /* Balandligi bir xil bo'lishi uchun */
+    border: 1px solid transparent;
+}
+
+.service-card:hover {
+    transform: translateY(-8px); /* Sichqoncha borganda sal ko'tariladi */
+    box-shadow: 0 20px 50px rgba(37, 99, 235, 0.1); /* Soya ko'karib kuchayadi */
+    border-color: #e0e7ff;
+}
+
+/* Ikonka dizayni (Dumaloq fon) */
+.service-icon-box {
+    width: 80px;
+    height: 80px;
+    background-color: #eff6ff; /* Juda och ko'k fon */
+    color: #2563EB; /* Ikonka rangi */
+    border-radius: 50%; /* Dumaloq */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px; /* Ikonka kattaligi */
+    flex-shrink: 0; /* Ikonka ezilib qolmasligi uchun */
+}
+
+/* Matnlar */
+.service-title {
+    font-size: 20px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 10px;
+}
+
+.service-desc {
+    color: #666;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* =========================================
+    MAHSULOTLAR SAHIFASI (PRODUCTS PAGE)
+   ========================================= */
+
+/* --- 1. SIDEBAR DIZAYNI --- */
+.filter-sidebar {
+    background-color: #fff;
+    padding-right: 15px; /* Grid bilan oraliq */
+}
+
+/* --- KATEGORIYA KARTALARI --- */
+.cat-card {
+    display: block; /* Link butun kartani egallashi uchun */
+    background-color: #ffffff;
+    border: 1px solid #f0f0f0;
+    border-radius: 16px;
+    padding: 25px 15px;
+    text-align: center;
+    transition: all 0.3s ease;
+    height: 100%;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+}
+
+.cat-card:hover {
+    transform: translateY(-5px); /* Tepaga sal ko'tarilish */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+    border-color: #2563EB; /* Cheti ko'k bo'ladi */
+}
+
+.cat-icon-box {
+    width: 60px;
+    height: 60px;
+    background-color: #eff6ff; /* Och ko'k fon */
+    color: #2563EB;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    margin: 0 auto 15px auto; /* O'rtaga joylash */
+    transition: 0.3s;
+}
+
+.cat-card:hover .cat-icon-box {
+    background-color: #2563EB;
+    color: #ffffff;
+}
+
+.cat-title {
+    font-weight: 700;
+    color: #333;
+    font-size: 15px;
+    margin: 0;
+}
+
+/* --- 2. NARX INPUTLARI (Raqam yozadigan joy) --- */
+.price-input-container {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.price-field {
+    width: 100%;
+    height: 40px;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 14px;
+    color: #333;
+    font-weight: 600;
+    outline: none;
+    transition: 0.3s;
+    background-color: #f8f9fa;
+}
+
+.price-field:focus {
+    border-color: #2563EB;
+    background-color: #fff;
+}
+
+/* Input ichidagi strelkalarni (spinners) yo'qotish */
+.price-field::-webkit-outer-spin-button,
+.price-field::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+}
+.price-field {
+    -moz-appearance: textfield;
+}
+
+/* --- 3. DUAL RANGE SLIDER (Sariq chiziqli) --- */
+.slider-container {
+    position: relative;
+    width: 100%;
+    height: 6px;
+    margin-top: 10px;
+}
+
+/* Orqa fon chizig'i (Kulrang) */
+.slider-track {
+    position: absolute;
+    width: 100%;
+    height: 6px;
+    background-color: #e9ecef; /* Och kulrang */
+    border-radius: 5px;
+    top: 0; bottom: 0; margin: auto;
+}
+
+/* Bo'yalgan chiziq (Sariq) */
+.slider-progress {
+    position: absolute;
+    height: 6px;
+    background-color: #2563EB; /* Rasmga mos SARIQ rang */
+    border-radius: 5px;
+    top: 0; bottom: 0; margin: auto;
+    left: 0%; 
+    right: 0%; /* JS buni o'zgartiradi */
+    z-index: 1;
+}
+
+/* Input Range (Ko'rinmas bo'lishi kerak, faqat ushlagichi qoladi) */
+.range-input {
+    position: relative;
+}
+
+.range-input input {
+    position: absolute;
+    width: 100%;
+    top: -6px; /* Track ustiga to'g'irlash */
+    background: none;
+    pointer-events: none; /* Sichqoncha bosganda tagiga o'tib ketishi uchun */
+    z-index: 2;
+}
+
+/* Dumaloq tugmalar (Thumb) - Chrome, Safari, Edge */
+.range-input input::-webkit-slider-thumb {
+    height: 22px;
+    width: 22px;
+    border-radius: 50%;
+    background: #fff; /* Oq ichi */
+    border: 3px solid #2563EB; /* Sariq ramka */
+    pointer-events: auto; /* Faqat dumaloqni ushlash mumkin */
+    cursor: grab;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15); /* Soya */
+    margin-top: -8px; /* Markazga keltirish */
+    transition: transform 0.1s;
+}
+
+.range-input input::-webkit-slider-thumb:active {
+    transform: scale(1.1); /* Ushlaganda sal kattalashadi */
+    cursor: grabbing;
+}
+
+/* Firefox uchun Thumb */
+.range-input input::-moz-range-thumb {
+    height: 20px;
+    width: 20px;
+    border: 3px solid #2563EB;
+    border-radius: 50%;
+    background: #fff;
+    pointer-events: auto;
+    cursor: grab;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* --- 4. MAHSULOT KARTALARI (Grid uchun) --- */
+/* Bu qism index.html dagi stillar bilan bir xil bo'lishi kerak, 
+   lekin agar "Products" sahifasida sal boshqacharoq bo'lsa, bu yerda to'g'irlaymiz */
+
+.product-item {
+    transition: all 0.3s ease;
+}
+
+/* Kartaning o'zi */
+.product-card {
+    background: #fff;
+    border-radius: 12px;
+    border: 1px solid #eee;
+    transition: all 0.3s ease;
+}
+
+.product-card:hover {
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transform: translateY(-3px);
+    border-color: transparent;
+}
+
+/* Badges (Yorliqlar) ranglari */
+.card-badge {
+    position: absolute;
+    top: 15px; left: 15px;
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    z-index: 2;
+}
+.badge-new { background-color: #d1e7dd; color: #0f5132; } /* Yashil */
+.badge-top { background-color: #fff3cd; color: #856404; } /* Sariq */
+.badge-sale { background-color: #f8d7da; color: #721c24; } /* Qizil */
+
+/* Rasm qutisi */
+.product-img-box {
+    height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+}
+.product-img-box img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+    transition: transform 0.3s;
+}
+.product-card:hover .product-img-box img {
+    transform: scale(1.05);
+}
+
+/* Reset tugmasi */
+#resetBtn {
+    border-radius: 8px;
+    font-weight: 500;
+    padding: 10px;
+}
+
+/* --- DO'KONLAR SAHIFASI (STORES PAGE) --- */
+
+.store-card {
+    background-color: #fff;
+    border-radius: 16px;
+    padding: 30px;
+    height: 100%;
+    border: 1px solid #f0f0f0;
+    /* Oddiy kartalar uchun yengil soya */
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03); 
+    transition: all 0.3s ease;
+}
+
+.store-card:hover {
+    transform: translateY(-5px); /* Sal ko'tarilish effekti */
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+/* --- ASOSIY OFIS (FEATURED) --- */
+.store-card.main-office {
+    background: linear-gradient(to right, #ffffff, #f0f7ff); /* Oqdan och ko'kka o'tish */
+    border: 2px solid #2563EB; /* Ko'k ramka */
+    padding: 50px; /* Kattaroq ichki joy */
+    position: relative;
+    box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15); /* Kuchliroq ko'k soya */
+}
+
+/* Asosiy ofis belgisini qo'yish */
+.badge-main {
+    background-color: #2563EB;
+    color: white;
+    padding: 6px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+/* Ma'lumotlar qatori (Manzil, Vaqt, Tel) */
+.store-info-row {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.store-icon {
+    color: #2563EB; /* Icon rangi */
+    font-size: 20px;
+    margin-right: 15px;
+    margin-top: -2px; /* Matn bilan to'g'rilash */
+}
+
+.store-title {
+    font-weight: 800;
+    color: #111;
+    margin-bottom: 20px;
+}
+
+/* --- BOG'LANISH SAHIFASI (CONTACT PAGE) --- */
+
+/* Chap tomondagi ikonkalari */
+.contact-icon-box {
+    width: 60px;
+    height: 60px;
+    background-color: #eff6ff; /* Juda och ko'k fon */
+    color: #2563EB; /* Icon rangi */
+    border-radius: 50%; /* Dumaloq */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    flex-shrink: 0;
+    margin-right: 20px;
+}
+
+.contact-label {
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.contact-value {
+    color: #555;
+    font-size: 16px;
+    text-decoration: none;
+    line-height: 1.5;
+}
+
+.contact-value:hover {
+    color: #2563EB;
+}
+
+/* O'ng tomondagi Forma kartasi */
+.contact-form-card {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.05); /* Yumshoq soya */
+    border: 1px solid #f0f0f0;
+}
+
+/* Form inputlari */
+.custom-input {
+    background-color: #f9fafb; /* Sal kulrang fon */
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 12px 15px;
+    font-size: 15px;
+}
+
+.custom-input:focus {
+    background-color: #fff;
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.form-label {
+    font-weight: 600;
+    font-size: 14px;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+/* Textarea (Xabar yozish joyi) */
+textarea.custom-input {
+    resize: none; /* O'lchamini o'zgartirib bo'lmasligi uchun */
+    height: 120px;
+}
+
+/* --- SAVAT (CART PAGE) --- */
+
+/* Mahsulot qatori */
+.cart-item {
+    background-color: #fff;
+    border-bottom: 1px solid #eee; /* Pastki chiziq */
+    padding: 20px 0;
+    display: flex;
+    align-items: center;
+}
+
+.cart-item:last-child {
+    border-bottom: none; /* Oxirgisida chiziq kerak emas */
+}
+
+/* Rasm qutisi */
+.cart-img-box {
+    width: 80px;
+    height: 80px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    margin-right: 20px;
+}
+
+.cart-img-box img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* Matnlar */
+.cart-item-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #111;
+    margin-bottom: 5px;
+}
+
+.cart-item-brand {
+    font-size: 13px;
+    color: #888;
+    margin-bottom: 5px;
+}
+
+.cart-item-price {
+    color: #2563EB; /* Ko'k rang */
+    font-weight: 700;
+    font-size: 16px;
+}
+
+/* Soni (+/-) boshqaruv */
+.quantity-box {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.btn-qty {
+    border: none;
+    background: none;
+    font-size: 20px;
+    color: #888;
+    transition: 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+}
+
+.btn-qty:hover {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+.qty-value {
+    font-weight: 600;
+    font-size: 16px;
+    width: 20px;
+    text-align: center;
+}
+
+/* O'chirish tugmasi */
+.btn-delete {
+    color: #bbb;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-delete:hover {
+    color: #dc3545; /* Qizil */
+}
+
+/* "Savatni tozalash" tugmasi (Pastda) */
+.clear-cart-btn {
+    color: #ff4d4f;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin-top: 20px;
+    font-weight: 500;
+}
+.clear-cart-btn:hover {
+    color: #d9363e;
+}
+
+/* --- O'NG TOMON (BUYURTMA TAFSILOTLARI) --- */
+.order-summary-card {
+    background-color: #fff;
+    padding: 30px;
+    /* Rasmda chegara yo'q, shunchaki oq fon */
+    border-radius: 0; 
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 15px;
+    color: #555;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 30px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #111;
+}
+
+.text-total-price {
+    color: #2563EB;
+    font-size: 22px;
+}
+
+/* --- SHAXSIY KABINET (PROFILE PAGE) --- */
+
+/* Sidebar Menyusi */
+.profile-sidebar {
+    background-color: #fff;
+    border-radius: 12px;
+    padding: 20px 0;
+    /* Mobilda chiroyli ko'rinishi uchun */
+    border: 1px solid #f0f0f0; 
+}
+
+.profile-link {
+    display: flex;
+    align-items: center;
+    padding: 12px 25px;
+    color: #555;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.2s;
+    border-left: 3px solid transparent; /* Chap tomondagi aktiv chiziq uchun joy */
+}
+
+.profile-link i {
+    font-size: 20px;
+    margin-right: 15px;
+    width: 24px;
+    text-align: center;
+}
+
+.profile-link:hover {
+    background-color: #f9f9f9;
+    color: #2563EB;
+}
+
+/* Aktiv menyu */
+.profile-link.active {
+    background-color: #eff6ff; /* Och ko'k fon */
+    color: #2563EB; /* Ko'k yozuv */
+    border-left-color: #2563EB; /* Chapda ko'k chiziq */
+}
+
+/* Chiqish tugmasi */
+.profile-link.text-danger:hover {
+    background-color: #fff5f5;
+    color: #dc3545;
+}
+
+/* Avatar qismi */
+.avatar-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.avatar-circle {
+    width: 80px;
+    height: 80px;
+    background-color: #e9ecef; /* Kulrang fon */
+    color: #555;
+    font-size: 24px;
+    font-weight: 700;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-transform: uppercase;
+}
+
+/* Form inputlari (Toza dizayn uchun) */
+.profile-input {
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 12px 15px;
+    font-weight: 500;
+    color: #333;
+}
+.profile-input:focus {
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.form-label-profile {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+/* --- A'ZOLIK SAHIFASI (MEMBERSHIP PAGE) --- */
+
+/* 1. Hero Banner */
+.membership-hero {
+    background: linear-gradient(135deg, #2563EB, #1d4ed8);
+    color: white;
+    padding: 60px 20px;
+    border-radius: 20px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.membership-badge {
+    background-color: rgba(255, 255, 255, 0.2);
+    padding: 8px 20px;
+    border-radius: 50px;
+    font-size: 14px;
+    font-weight: 600;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+/* 2. Tarif Kartalari (Pricing) */
+.pricing-card {
+    background: #fff;
+    border: 1px solid #f0f0f0;
+    border-radius: 20px;
+    padding: 40px 30px;
+    text-align: center;
+    transition: all 0.3s ease;
+    height: 100%;
+    position: relative;
+}
+
+.pricing-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.08);
+}
+
+/* O'rtadagi "Kumush" karta (Featured) */
+.pricing-card.featured {
+    border: 2px solid #2563EB;
+    box-shadow: 0 10px 40px rgba(37, 99, 235, 0.1);
+    z-index: 2;
+}
+
+.pricing-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+    display: inline-block;
+}
+.bronze-color { color: #cd7f32; }
+.silver-color { color: #9ca3af; }
+.gold-color { color: #ffd700; }
+
+.price-text {
+    font-size: 32px;
+    font-weight: 800;
+    color: #111;
+    margin: 15px 0;
+}
+
+.price-period {
+    font-size: 14px;
+    color: #777;
+    font-weight: 400;
+}
+
+/* Ro'yxat (List) */
+.pricing-features {
+    list-style: none;
+    padding: 0;
+    margin: 30px 0;
+    text-align: left;
+}
+
+.pricing-features li {
+    margin-bottom: 12px;
+    font-size: 15px;
+    color: #555;
+    display: flex;
+    align-items: center;
+}
+
+.pricing-features li i {
+    color: #10b981; /* Yashil pichka */
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+/* 3. Biznes Banner */
+.business-banner {
+    background: linear-gradient(135deg, #2563EB, #1e40af);
+    border-radius: 20px;
+    padding: 50px;
+    color: white;
+    margin: 60px 0;
+    position: relative;
+    overflow: hidden;
+}
+
+.business-icon-box {
+    width: 60px;
+    height: 60px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+/* 4. Taqqoslash Jadvali */
+.comparison-table {
+    width: 100%;
+    margin-bottom: 60px;
+    border-collapse: separate;
+    border-spacing: 0;
+}
+
+.comparison-table th {
+    background-color: #f8f9fa;
+    padding: 20px;
+    font-weight: 700;
+    text-align: center;
+    border-bottom: 2px solid #eee;
+}
+
+.comparison-table th:first-child {
+    text-align: left;
+    border-top-left-radius: 12px;
+}
+.comparison-table th:last-child {
+    border-top-right-radius: 12px;
+}
+
+.comparison-table td {
+    padding: 15px 20px;
+    border-bottom: 1px solid #eee;
+    text-align: center;
+    color: #555;
+}
+
+.comparison-table td:first-child {
+    text-align: left;
+    font-weight: 600;
+    color: #333;
+}
+
+.comparison-table tr:hover td {
+    background-color: #f9f9f9;
+}
+
+/* Highlight qilingan ustun (Kumush) */
+.col-highlight {
+    background-color: #eff6ff !important; /* Och ko'k fon */
+    color: #2563EB !important;
+    font-weight: 700;
+}
+
+/* --- KIRISH (LOGIN) SAHIFASI --- */
+
+/* Orqa fon */
+.login-page {
+    background-color: #f0f2f5; /* Yengil kulrang fon */
+    min-height: 100vh;
+}
+
+/* Asosiy Karta */
+.login-card {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0,0,0,0.08); /* Chiroyli soya */
+}
+
+/* Tablar (Tugmalar) dizayni */
+.login-tabs {
+    background-color: #f8f9fa;
+    padding: 5px;
+    border-radius: 12px;
+    display: flex;
+    margin-bottom: 30px;
+}
+
+.login-tab {
+    flex: 1; /* Ikkala tugma teng joy egallaydi */
+    border: none;
+    background: transparent;
+    padding: 12px;
+    border-radius: 10px;
+    font-weight: 600;
+    color: #666;
+    transition: all 0.3s ease;
+}
+
+/* Aktiv tugma (Oq fon va ko'k yozuv) */
+.login-tab.active {
+    background-color: #fff;
+    color: #2563EB;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.login-tab:hover:not(.active) {
+    background-color: #e9ecef;
+}
+
+/* Inputlar */
+.login-card .form-control {
+    padding: 12px 15px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    background-color: #fcfcfc;
+}
+
+.login-card .form-control:focus {
+    background-color: #fff;
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.login-card .form-label {
+    font-weight: 500;
+    font-size: 14px;
+    color: #444;
+}
+
+/* =========================================
+    1. GLOBAL SOZLAMALAR (UMUMIY)
+   ========================================= */
+body {
+    background-color: #f3f4f6; /* Sayt foni (yengil kulrang) */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* Asosiy Konteyner (O'rtada turishi uchun) */
+.main-container {
+    max-width: 1440px;
+    width: 100%;
+    background-color: #fff;
+    min-height: 100vh;
+    margin: 0 auto;
+    box-shadow: 0 0 20px rgba(0,0,0,0.05);
+}
+
+/* =========================================
+    2. HEADER (YUQORI QISM)
+   ========================================= */
+.top-bar {
+    background-color: #111827; /* To'q qora-ko'k */
+    font-size: 13px;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: 800;
+    color: #2563EB; /* Asosiy ko'k rang */
+    text-decoration: none;
+}
+
+/* Qidiruv qutisi */
+.search-box-wrapper {
+    position: relative;
+}
+
+.search-input {
+    border-radius: 8px;
+    padding: 10px 15px;
+    padding-right: 50px;
+    border: 1px solid #e5e7eb;
+    background-color: #f9fafb;
+}
+
+.search-input:focus {
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.search-btn {
+    position: absolute;
+    right: 5px;
+    top: 50%;
+    transform: translateY(-50%);
+    border: none;
+    background: transparent;
+    color: #6b7280;
+}
+
+/* Ikonkalar (Savat, Yurak, Profil) */
+.nav-icon {
+    font-size: 22px;
+    color: #374151;
+    transition: 0.2s;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.nav-icon:hover {
+    color: #2563EB;
+}
+
+.badge-count {
+    position: absolute;
+    top: -5px;
+    right: -8px;
+    font-size: 10px;
+    padding: 3px 6px;
+    border-radius: 50%;
+    color: white;
+}
+
+/* Menyu Linklari */
+.main-links .nav-link {
+    font-weight: 500;
+    color: #4b5563;
+    padding: 10px 15px;
+    transition: 0.2s;
+}
+
+.main-links .nav-link:hover,
+.main-links .nav-link.active {
+    color: #2563EB;
+}
+
+/* =========================================
+    3. SAVAT SAHIFASI STYLES (CART)
+   ========================================= */
+
+/* Mahsulot qatori */
+.cart-item {
+    background-color: #fff;
+    border: 1px solid #f0f0f0;
+    border-radius: 12px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    transition: all 0.2s;
+}
+
+.cart-item:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+    border-color: #e5e7eb;
+}
+
+/* Rasm qutisi */
+.cart-img-box {
+    width: 90px;
+    height: 90px;
+    background-color: #f9fafb;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px;
+    margin-right: 20px;
+    flex-shrink: 0;
+}
+
+.cart-img-box img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+/* Matnlar */
+.cart-item-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #111;
+    margin-bottom: 4px;
+}
+
+.cart-item-brand {
+    font-size: 13px;
+    color: #9ca3af;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.cart-item-price {
+    color: #2563EB;
+    font-weight: 700;
+    font-size: 17px;
+}
+
+/* Soni (+/-) boshqaruv */
+.quantity-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #f9fafb;
+    padding: 5px 10px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+}
+
+.btn-qty {
+    border: none;
+    background: none;
+    font-size: 16px;
+    color: #6b7280;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    transition: 0.2s;
+}
+
+.btn-qty:hover {
+    color: #2563EB;
+    background-color: #fff;
+    border-radius: 4px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.qty-value {
+    font-weight: 600;
+    font-size: 15px;
+    width: 25px;
+    text-align: center;
+}
+
+/* O'chirish tugmasi */
+.btn-delete {
+    color: #d1d5db;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.btn-delete:hover {
+    color: #dc2626; /* Qizil */
+    transform: scale(1.1);
+}
+
+/* "Savatni tozalash" tugmasi */
+.clear-cart-btn {
+    color: #ef4444;
+    font-size: 14px;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 15px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+.clear-cart-btn:hover {
+    color: #dc2626;
+    text-decoration: underline;
+}
+
+/* O'NG TOMON (BUYURTMA TAFSILOTLARI) */
+.order-summary-card {
+    background-color: #f9fafb; /* Sal farqli fon */
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid #f0f0f0;
+}
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    font-size: 15px;
+    color: #4b5563;
+}
+
+.summary-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+    margin-bottom: 25px;
+    padding-top: 20px;
+    border-top: 2px solid #e5e7eb;
+    font-size: 18px;
+    font-weight: 700;
+    color: #111;
+}
+
+.text-total-price {
+    color: #2563EB;
+    font-size: 24px;
+}
+
+/* =========================================
+    4. FOOTER (PASTKI QISM)
+   ========================================= */
+.site-footer {
+    background-color: #111827;
+    color: #9ca3af;
+    padding-top: 60px;
+    padding-bottom: 20px;
+    margin-top: auto; /* Footer eng pastda turishi uchun */
+}
+
+.footer-title {
+    color: #fff;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-links li {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    color: #9ca3af;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.footer-links a:hover {
+    color: #2563EB;
+    padding-left: 5px;
+}
+
+.social-btn {
+    width: 36px;
+    height: 36px;
+    background-color: rgba(255,255,255,0.1);
+    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-right: 10px;
+    transition: 0.3s;
+}
+
+.social-btn:hover {
+    background-color: #2563EB;
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 20px;
+    margin-top: 40px;
+    font-size: 13px;
+}
+
+.payment-badge {
+    background-color: rgba(255,255,255,0.1);
+    color: #fff;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 12px;
+    margin-left: 5px;
+}
+
+/* =========================================
+    MAHSULOT TAVSIFI SAHIFASI (PRODUCT DETAIL)
+   ========================================= */
+
+/* 1. Breadcrumb (Tepadagi yo'lakcha) */
+.breadcrumb-section {
+    background-color: #f9fafb;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+.breadcrumb a {
+    color: #6b7280;
+    text-decoration: none;
+}
+.breadcrumb-item.active {
+    color: #2563EB;
+}
+
+/* 2. Rasmlar Qismi */
+.product-detail-image {
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 12px;
+    padding: 20px;
+    position: relative;
+    text-align: center;
+    height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-detail-image img {
+    max-height: 100%;
+    max-width: 100%;
+    object-fit: contain;
+}
+
+/* Kichik rasmlar (Thumbnails) */
+.product-thumbnails {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.product-thumbnails img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+    background: #fff;
+}
+
+.product-thumbnails img:hover,
+.product-thumbnails img.active {
+    border-color: #2563EB;
+    box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+/* 3. Ma'lumotlar Qismi */
+.product-brand-large {
+    color: #2563EB;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 14px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.product-detail-title {
+    font-weight: 800;
+    font-size: 28px;
+    color: #111;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+/* Narxlar */
+.product-detail-price {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.current-price {
+    font-size: 28px;
+    font-weight: 700;
+    color: #2563EB;
+}
+
+.old-price {
+    font-size: 18px;
+    color: #9ca3af;
+    text-decoration: line-through;
+}
+
+.discount-badge {
+    background-color: #fee2e2;
+    color: #dc2626;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+/* Xususiyatlar ro'yxati */
+.features-list {
+    list-style: none;
+    padding: 0;
+}
+.features-list li {
+    margin-bottom: 8px;
+    font-size: 15px;
+    color: #555;
+}
+
+/* 4. Soni va Tugmalar */
+.quantity-selector {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.qty-btn {
+    background-color: #f8f9fa;
+    border: none;
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+    cursor: pointer;
+    color: #333;
+    transition: 0.2s;
+}
+
+.qty-btn:hover {
+    background-color: #e9ecef;
+}
+
+.qty-input {
+    width: 50px;
+    height: 40px;
+    text-align: center;
+    border: none;
+    border-left: 1px solid #dee2e6;
+    border-right: 1px solid #dee2e6;
+    font-weight: 600;
+    outline: none;
+    /* Input strelkalarini yo'qotish */
+    -moz-appearance: textfield;
+}
+.qty-input::-webkit-outer-spin-button,
+.qty-input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* 5. Yetkazib berish info */
+.product-delivery-info {
+    background-color: #f9fafb;
+    border-radius: 12px;
+    padding: 20px;
+    border: 1px solid #f0f0f0;
+}
+
+.delivery-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+.delivery-item:last-child {
+    margin-bottom: 0;
+}
+
+.delivery-item i {
+    font-size: 24px;
+    background-color: #eff6ff;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+/* 6. Tabs (Tavsif, Xususiyatlar) */
+.nav-tabs .nav-link {
+    color: #555;
+    font-weight: 600;
+    border: none;
+    border-bottom: 3px solid transparent;
+    padding-bottom: 10px;
+}
+
+.nav-tabs .nav-link.active {
+    color: #2563EB;
+    border-bottom-color: #2563EB;
+    background: none;
+}
+
+.nav-tabs .nav-link:hover {
+    border-color: transparent;
+    color: #2563EB;
+}
+
+.tab-content {
+    padding-top: 20px;
+    color: #555;
+    line-height: 1.6;
+}
+/* --- CARD LINK FIX --- */
+
+/* 1. Karta ichidagi hamma narsa linkning tagida qolmasligi uchun */
+.product-card {
+    position: relative; /* Bootstrapda bor, lekin CSSda ham tursin */
+}
+
+/* 2. Tugmalarni "tepaga" ko'tarish */
+.card-actions, 
+.btn-cart {
+    position: relative;
+    z-index: 2; /* Linkdan ustun turishi shart */
+}
+
+/* 3. Link bosilganda kartani to'liq qoplashi uchun */
+.product-card .stretched-link {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1; /* Tugmalardan pastda turadi */
+}
+
+/* RESPONSIVE (TELEFONLAR UCHUN) */
+@media (max-width: 768px) {
+    .cart-item {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .cart-img-box {
+        margin-bottom: 15px;
+        width: 100%;
+        height: 150px;
+    }
+    
+    .quantity-box {
+        margin-top: 10px;
+        margin-bottom: 10px;
+    }
+    
+    .ms-4 { /* Trash icon */
+        margin-left: 0 !important;
+        position: absolute;
+        top: 20px;
+        right: 20px;
+    }
+    
+    .cart-item {
+        position: relative; /* Absolut trash icon uchun */
+    }
+}
+
+/* RESPONSIVE: Telefonlarda rasm kichikroq bo'lsin */
+@media (max-width: 768px) {
+    .about-image-wrapper {
+        height: 300px;
+    }
+
+    .about-text {
+        font-size: 16px;
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 991px) {
+    .main-container {
+        width: 100%;
+    }
+
+    .hero-title {
+        font-size: 2.2rem;
+    }
+
+    .hero-box {
+        flex-direction: column;
+        text-align: center;
+        height: auto;
+    }
+
+    .hero-main-img {
+        margin-top: 20px;
+        max-height: 300px;
+    }
+}
